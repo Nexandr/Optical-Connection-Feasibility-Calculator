@@ -30,7 +30,7 @@ Download from: https://www.python.org/downloads/
 
 ### Python Packages
 
-The only packages your code directly uses are listed below. Everything else in the venv is a dependency pulled in automatically.
+The only packages the code directly uses are listed below. Everything else in the venv is a dependency pulled in automatically.
 
 | Package | Version used | Purpose |
 |---|---|---|
