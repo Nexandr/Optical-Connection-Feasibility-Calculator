@@ -81,7 +81,7 @@ pip install streamlit matplotlib numpy pytest
 ## Running the App
 
 ```bash
-streamlit run app.py
+.venv\Scripts\streamlit.exe run app.py
 ```
 
 Streamlit will open the app in your browser automatically at `http://localhost:8501`.
